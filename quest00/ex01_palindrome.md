@@ -1,7 +1,7 @@
-# STEP 1
-## Pseudocode
+* STEP 1
+** Pseudocode
 
-
+``` Python
 FUNCTION check(input_string):
 
 1 remove spaces and punctuation
@@ -13,7 +13,7 @@ FUNCTION check(input_string):
 4 RETURN True
 
 
-### python Implementation
+*** python Implementation
 
 def check(s):
     s = s.replace(" ", "")
@@ -29,8 +29,7 @@ def check(s):
 
     return True
 
-
-## test cases
+# test cases
 
 examples = ["racecar", "hello", "A man a plan a canal Panama"]
 
@@ -38,8 +37,8 @@ for word in examples:
     result = check(word)
     print(result)
 
-# Step 3
-### Reflection
+* Step 3
+** Reflection
  
  1. what did you learn from sloving it before asking AI?
 
