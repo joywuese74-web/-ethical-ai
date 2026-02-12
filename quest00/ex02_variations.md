@@ -9,12 +9,19 @@ def check(s):
 
     while left < right:
         if s[left] != s[right]:
-            return left
+            return False, left
         
         left += 1
         right -= 1
 
-    return -1
+    return  True, None
+#  test cases
+
+examples = ["racecar", "hello", "A man a plan a canal Panama"]
+
+for word in examples:
+    result = check(word)
+    print(result)
 
 
 # 3

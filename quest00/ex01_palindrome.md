@@ -16,7 +16,7 @@ FUNCTION check(input_string):
 *** python Implementation
 
 def check(s):
-    s = ''.join(c for c in s if c.isalnum())
+    s = ''.join(c.lower() for c in s if c.isalnum())
     left = 0
     right = len(s) - 1
 
