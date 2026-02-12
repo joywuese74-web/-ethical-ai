@@ -29,6 +29,6 @@ Conceptual Understanding                3/5                       Asking 'why' q
 
 # improvement plan for critical evaluation
 
-1 Make my code clean and and brief
+1 Make my code clean and  brief
 2 Mentally testing edge cases
 3 After solving, i think about what input would break my code and then try to work on it

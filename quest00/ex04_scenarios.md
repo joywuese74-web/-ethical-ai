@@ -18,4 +18,4 @@ In the absence of AI in learning a newly released library, i will read official 
 
 # Reflection
 
-From the above risks of over-reliance on AI, i discover that with or without AI, there will always be problems to solve and using AI fairly is the only way amplify knowledge and reduce the risk of future failure as a result of knowledge gap
+From the above risks of over-reliance on AI, i discover that with or without AI, there will always be problems to solve and using AI fairly is the only way  to amplify knowledge and reduce the risk of future failure as a result of knowledge gap
