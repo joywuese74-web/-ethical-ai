@@ -3,7 +3,7 @@
 Answer:   so far, i have used AI purposfully in getting assistance on how to approach questions so as to think correctlly on how to further solve the problem 
 
 ## Do you usually try problems yourself first?
-Answer:  yes, i do take 15minutes to think on questions before attempting to answer it. and while doing this, i break the questions into smaller pieces and think about posible ways to solving the problem before seeking for help from AI
+Answer:  yes, i do take 15minutes to reason deeper into the questions before attempting to answer it. and while doing this, i break the questions into smaller pieces and think about posible ways to solving the problem before seeking for help from AI
 
 ## Can you explain code you've submitted without AI's help?
 

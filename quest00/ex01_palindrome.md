@@ -46,7 +46,7 @@ for word in examples:
 
  2. How is your understanding different now?
 
- Answer: Now that i think about solving the problem before AI, i understand that they are million ways to solving a particular problem and hence, am more open to thinking critically and productively towards problems
+ Answer: Now that i think about solving the problem before AI, i understand that they are hunderd ways to solving a particular problem and hence, am more open to thinking critically and productively towards problems
 
  3. Could you now write similar functions (e.g., reverse a string) without help?
 
