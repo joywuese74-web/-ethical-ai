@@ -24,7 +24,18 @@ for word in examples:
     print(result)
 
 
+# 2
+##   After your first attempt, ask AI:
+  Answer:  after the my first attempt, i asked AI  in the case of "case-insensitivity; i was told that casefold() is more better than lower() because it can handle non-english words but the lower() cannot handle non-english words. 
+
+
+
+
+
+
+
 # 3
+
 
 ## Reflect on what AI added that you didn't consider initially
 

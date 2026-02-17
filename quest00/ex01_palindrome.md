@@ -18,7 +18,7 @@ If the loop finishes → return true (its a palindrome)
 *** python Implementation
 
 def check(s):
-    s = ''.join(c.lower() for c in s if c.isalnum())    # this string cleans the  string
+    s = ''.join(c.lower() for c in s if c.isalnum())    # this line of code cleans the  string
 
     left = 0         # points to the first character of the string
     right = len(s) - 1      # points to the last character of the string
