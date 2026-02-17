@@ -9,12 +9,12 @@ def check(s):
 
     while left < right:
         if s[left] != s[right]:
-            return False, left
+            return False, left     #it shows where the index of the character   where the difference occured 
         
         left += 1
         right -= 1
 
-    return  True, None
+    return  True, None     # returns no index  because no mismatch was found
 #  test cases
 
 examples = ["racecar", "hello", "A man a plan a canal Panama"]

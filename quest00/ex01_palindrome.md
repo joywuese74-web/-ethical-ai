@@ -2,30 +2,33 @@
 ** Pseudocode
 
 ``` Python
-FUNCTION check(input_string):
+define the function
+Clean the string (remove symbols and make lowercase).
 
-1 remove spaces and punctuation
-2 initialize two pointers: left = 0, right = length -1
-3 WHILE left < right:
-    IF character at left != character at right:
-        RETURN False
-    Increment left, decrement right 
-4 RETURN True
+Set two pointers:  One starting at the beginning.
+                    One starting at the end.
+
+Compare characters moving inward.( using While loop)
+
+If any pair doesn’t match → return false (not a palindrome)
+
+If the loop finishes → return true (its a palindrome)
 
 
 *** python Implementation
 
 def check(s):
-    s = ''.join(c.lower() for c in s if c.isalnum())
-    left = 0
-    right = len(s) - 1
+    s = ''.join(c.lower() for c in s if c.isalnum())    # this string cleans the  string
+
+    left = 0         # points to the first character of the string
+    right = len(s) - 1      # points to the last character of the string
 
     while left < right:
-        if s[left] != s[right]:
+        if s[left] != s[right]:  #comparism of the characters in the string
             return False
         
-        left += 1
-        right -= 1
+        left += 1  # increamenting to  the right
+        right -= 1 # decreamenting to the left
 
     return True
 
