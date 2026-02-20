@@ -1,7 +1,7 @@
 * STEP 1
 ** Pseudocode
 
-``` Python
+
 define the function
 Clean the string (remove symbols and make lowercase).
 
@@ -17,6 +17,8 @@ If the loop finishes → return true (its a palindrome)
 
 *** python Implementation
 
+
+```py
 def check(s):
     s = ''.join(c.lower() for c in s if c.isalnum())    # this line of code cleans the  string
 
@@ -38,7 +40,8 @@ examples = ["racecar", "hello", "A man a plan a canal Panama"]
 
 for word in examples:
     result = check(word)
-    print(result)
+    print(result) 
+ ```
 
 * Step 3
 ** Reflection
@@ -49,7 +52,8 @@ for word in examples:
 
  2. How is your understanding different now?
 
- Answer: Now that i think about solving the problem before AI, i understand that they are hunderd ways to solving a particular problem and hence, am more open to thinking critically and productively towards problems
+ Answer: if i had asked AI, i would have known the code but i would not have known the logic behind it. i now know how two pointer approach is better for larger strings
+
 
  3. Could you now write similar functions (e.g., reverse a string) without help?
 

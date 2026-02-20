@@ -11,7 +11,8 @@ Answer:  yes, i can explain code that i have submitted due to the fact that i th
 
 ## what would happen if AI was unavailable during an exam or job test?
 
-Answer:  with the skills and knowledge aquired while performing this excercise along with the others, i am confidence that i can defend my self uprightly during an exam or job test
+Answer:  In the absence of AI, the performance of an individual would reflect true knowledge about coding. Also, there will be reduced risk of academic or professional misconduct. so, for the reason of fear of failure, there will be a shift in preparation strategies of individuals
+
 
 
 # 2
@@ -23,4 +24,5 @@ Answer: B: Uses AI as a learning amplifier
 
 ##      Write a short paragraph describing where you are today and what type of learner you want to become.
 
-Answer: i am currently in a condition where i think about  how to know what should be done or how to know the function to use. however, it is my earnest desire to come that point where i am super active at every instance knowing what to do, how to do it and when to do it so as to be able to solve problem effectively on time. 
+Answer: For now, i am in the middle stage of my coding journey where i know how to write simple codes with foundamentals of programming, but am working to improve my efficiency into writing and building complex program on my own
+
